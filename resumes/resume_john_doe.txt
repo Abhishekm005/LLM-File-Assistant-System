@@ -1,0 +1,20 @@
+John Doe
+Software Engineer
+Email: john.doe@example.com
+Location: Bengaluru, India
+
+SUMMARY
+Backend-focused software engineer with 4 years of experience building Java
+and Python services.
+
+SKILLS
+Java, Python, Spring Boot, REST API, SQL, MySQL, Docker, Git, AWS
+
+EXPERIENCE
+Software Engineer, TechNova, 2022-2026
+- Built Spring Boot REST APIs used by internal business applications.
+- Automated data-processing workflows using Python.
+- Improved API response time through SQL query optimization.
+
+EDUCATION
+B.Tech in Computer Science, ABC Institute, 2022

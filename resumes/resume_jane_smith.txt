@@ -1,0 +1,19 @@
+Jane Smith
+Full Stack Developer
+Email: jane.smith@example.com
+Location: Pune, India
+
+SUMMARY
+Full stack developer with 5 years of experience in web applications.
+
+SKILLS
+JavaScript, TypeScript, React, Node.js, Python, PostgreSQL, Docker, AWS
+
+EXPERIENCE
+Senior Developer, WebWorks, 2021-2026
+- Developed React dashboards and Node.js APIs.
+- Used Python scripts for testing and data migration.
+- Designed PostgreSQL schemas for reporting systems.
+
+EDUCATION
+B.E. Computer Engineering, XYZ University, 2021

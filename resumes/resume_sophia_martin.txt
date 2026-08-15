@@ -1,0 +1,19 @@
+Sophia Martin
+DevOps Engineer
+Email: sophia.martin@example.com
+Location: Mumbai, India
+
+SUMMARY
+DevOps engineer with experience in cloud infrastructure and automation.
+
+SKILLS
+AWS, Azure, Docker, Kubernetes, Python, Bash, Terraform, GitHub Actions
+
+EXPERIENCE
+DevOps Engineer, CloudOps, 2021-2026
+- Automated infrastructure using Terraform and Python.
+- Built CI/CD pipelines with GitHub Actions.
+- Managed Docker and Kubernetes deployments.
+
+EDUCATION
+B.Tech in Information Technology, Modern Institute, 2021

@@ -12,13 +12,12 @@ another OpenAI-compatible endpoint.
 ## Project structure
 
 ```text
-llm_file_assistant_assignment/
+LLM File Assistant System/
 ├── fs_tools.py
 ├── llm_file_assistant.py
 ├── requirements.txt
 ├── .env.example
 ├── README.md
-├── demo_video_script.md
 └── resumes/
     ├── resume_john_doe.txt
     ├── resume_jane_smith.txt
